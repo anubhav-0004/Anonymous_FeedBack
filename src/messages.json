@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Message from John Doe",
+        "content": "Hello, this is a message from John Doe.",
+        "received": "15min ago"
+    },
+    {
+        "title": "Message from Jane Smith",
+        "content": "Hi, this is a message from Jane Smith.",
+        "received": "10min ago"
+    },
+    {
+        "title": "Message from Alex Johnson",
+        "content": "Hey, this is a message from Alex Johnson.",
+        "received": "1day ago"
+    },
+    {
+        "title": "Message from Anonymous",
+        "content": "This is a message from an anonymous user.",
+        "received": "Just now"
+    }
+]
